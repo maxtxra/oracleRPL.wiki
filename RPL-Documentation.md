@@ -1,17 +1,17 @@
 Bem vindo a documentação RPL <br>
-Como funciona o RPL?
-Geralmente, o RPL é adicionado ao HTML para extrair dados de várias fontes de dados dentro da Responsys antes do envio do e-mail.
+Como funciona o RPL? <br>
+Geralmente, o RPL é adicionado ao HTML para extrair dados de várias fontes de dados dentro da Responsys antes do envio do e-mail. <br> <br>
 
-Ele também pode ser usado para fazer uma série de coisas como:
+Ele também pode ser usado para fazer uma série de coisas como:<br>
 
-declarações if-else
-links de referência em uma tabela de links
-passar dados para uma tabela de links
-atribuir variáveis
-analisar dados XML ou JSON
-fazer matemática
-verificar valores
-etc
+declarações if-else <br>
+links de referência em uma tabela de links <br>
+Transferir dados para uma tabela de links <br>
+atribuir variáveis <br>
+analisar dados XML ou JSON <br>
+cálculos matemáticos <br>
+verificar valores e condições <br>
+etc <br>
 
 ## **Manual Responsys RPL**
 [Conceitos RPL](https://docs.oracle.com/en/cloud/saas/marketing/responsys-develop/RPL/RPLConcepts.htm)
