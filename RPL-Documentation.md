@@ -1,4 +1,4 @@
-• Welcome to the RPL documentation
+• **Welcome to the RPL documentation**
 How does RPL work?
 Typically, RPL is added to HTML to extract data from various data sources within Responsys before sending the email.
 
@@ -15,7 +15,7 @@ check values and conditions
 etc
 
 
-Bem vindo a documentação RPL <br>
+•**Bem vindo a documentação RPL <br>**
 Como funciona o RPL? <br>
 Geralmente, o RPL é adicionado ao HTML para extrair dados de várias fontes de dados dentro da Responsys antes do envio do e-mail. <br> <br>
 
