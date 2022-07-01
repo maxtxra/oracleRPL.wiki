@@ -43,5 +43,4 @@ To view e-mail in a browser instead of built-in e-mail page you need to use the 
 
 Example: <br>
 
-<a href='${form(campaign.name)}' target="_blank">
-***
+**`<a href='${form(campaign.name)}' target="_blank">`**
