@@ -37,7 +37,7 @@ etc <br>
 ***
 
 
-[View E-mail in Browser](https://docs.oracle.com/en/cloud/saas/marketing/responsys-user/tips-cmpnm.htm)
+## [View E-mail in Browser](https://docs.oracle.com/en/cloud/saas/marketing/responsys-user/tips-cmpnm.htm)
 
 Para visualizar o e-mail no navegador utilize esse trecho de código ${form(campaign.name)}' dentro do seu html <br>
 
