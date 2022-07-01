@@ -46,4 +46,4 @@ Exemplo: <br>
 **`<a href='${form(campaign.name)}' target="_blank">`**
 
 ## Botão descadastrar
-**`a href="${unsubscribeLink}" style="color: #000000;  text-decoration: none; font-weight: bold; line-height: 20px">Descadastre-se aqui</a>`**
+**`<a href="${unsubscribeLink}">Descadastre-se aqui</a>`**
