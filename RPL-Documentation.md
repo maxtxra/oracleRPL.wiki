@@ -39,8 +39,11 @@ etc <br>
 
 [View E-mail in Browser](https://docs.oracle.com/en/cloud/saas/marketing/responsys-user/tips-cmpnm.htm)
 
-To view e-mail in a browser instead of built-in e-mail page you need to use the ${form(campaign.name)}' inside your html. <br>
+Para visualizar o e-mail no navegador utilize esse trecho de código ${form(campaign.name)}' dentro do seu html <br>
 
-Example: <br>
+Exemplo: <br>
 
 **`<a href='${form(campaign.name)}' target="_blank">`**
+
+## Botão descadastrar
+**`a href="${unsubscribeLink}" style="color: #000000;  text-decoration: none; font-weight: bold; line-height: 20px">Descadastre-se aqui</a>`**
