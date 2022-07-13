@@ -30,3 +30,15 @@ Exemplo: <br>
 
 ### Botão descadastrar
 **`<a href="${unsubscribeLink}">Descadastre-se aqui</a>`**
+
+
+## Dinamizações de E-mail
+### Criando itens com variáveis dinâmicas
+Ao criar um novo e-mail html, vamos em
+Data sources > adicionar variáveis > inserir os nomes de variáveis e seus valores
+Exemplo de código:
+
+
+
+
+
