@@ -9,8 +9,10 @@ Dados > Lista de Perfis > Aba Grupos de Seed > Criar Grupos de Seed
 
 ### Configuração
 
-**No painel lateral esquerdo navege até Data > Connect <br>
-** Um painel como o apresentado abaixo irá abrir para configurar
+No painel lateral esquerdo navege até Data > Connect <br>
+Um painel como o apresentado abaixo irá abrir para configurar
+
+
 
 
 
