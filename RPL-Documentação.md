@@ -38,13 +38,13 @@ Ao criar um novo e-mail html, vamos em
 Data sources > adicionar variáveis > inserir os nomes de variáveis e seus valores
 Exemplo de código:
 
-### Criar Assunto com Variáveis:
-Situação: Nome do usuário em uma tabela aparecer no assunto:
-${NOMEDATABELA.FIRST_NAME?skip?cap_first} olá, esse é um teste!
-O que usuário vê: Fulano olá, esse é um teste.
-nomedatabela.FIRST_NAME? = Pega o dado do campo first_name da tabela
-skip?= Caso não tenha primeiro nome ignora a regra
-cap_first= Coloca a primeira letra em maiúsculo se passar do skip
+### Criar Assunto com Variáveis
+Situação: Nome do usuário em uma tabela aparecer no assunto: <br>
+${NOMEDATABELA.FIRST_NAME?skip?cap_first} olá, esse é um teste! <br>
+O que usuário vê: Fulano olá, esse é um teste. <br>
+nomedatabela.FIRST_NAME? = Pega o dado do campo first_name da tabela <br>
+skip?= Caso não tenha primeiro nome ignora a regra <br>
+cap_first= Coloca a primeira letra em maiúsculo se passar do skip <br>
 
 
 
